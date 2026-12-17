@@ -13,3 +13,8 @@ frontend/build/
 
 # OS
 .DS_Store
+
+# IDE / AI tool settings
+.idea/
+.claude/
+.vscode/
