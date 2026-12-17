@@ -5,8 +5,8 @@
 Final Project — Computer Science: Critical Thinking, Problem Solving, and
 21st-Century Skills
 
-**Authors:** Ahmad Sublaban 322946690
-             Leen Alwawi 212419147
+**Authors:** Ahmad Sublaban
+             Leen Alwawi
 
 ---
 
